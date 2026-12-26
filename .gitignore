@@ -1,0 +1,7 @@
+# PyInstaller output
+build/
+dist/
+
+# Python cache
+__pycache__/
+*.pyc
